@@ -1,25 +1,18 @@
 [Korea University · Medical Artificial Intelligence Lab](http://mailab.korea.ac.kr/) · [BCI Team](http://mailab.korea.ac.kr/research/team_bci.html)
 
-## 2026 · EEG/EMG Foundation Challenge
+<img src="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/challenge-index.svg" width="1080" alt="KU_MAILAB at NeurIPS. 2026 EEG/EMG Foundation Challenge: Yneuro Best all-round performance, with 5th, 13th and 12th in the EEG tracks. 2025 EEG Foundation Challenge: team ranks recalculated from the organizer snapshot, 13th overall and 9th in Challenge 2 among 160 teams.">
 
-<a href="https://neural-interfaces26.github.io/prizes"><img src="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/neurips-2026.svg" width="1000" alt="NeurIPS 2026: KU_MAILAB won Yneuro’s Best all-round performance award, placing 5th in EEG-to-Image, 13th in BCI Decoding, and 12th in Sleep Onset Detection."></a>
+| | **2026 · EEG/EMG Foundation Challenge** | **2025 · EEG Foundation Challenge** |
+| --- | --- | --- |
+| **Tasks** | Image retrieval from EEG, decoding mental tasks across sessions, and sleep onset prediction. | Trial reaction time and participant-level externalizing scores using Healthy Brain Network EEG. |
+| **Result** | **Yneuro Best all-round performance** · 5th in EEG-to-Image, 13th in BCI Decoding, 12th in Sleep Onset. | **13/160 overall · 17/160 in C1 · 9/160 in C2.** Recalculated team ranks from the [organizer’s final snapshot](https://github.com/eeg2025/eeg2025.github.io/tree/b6e45f3b731e669dec49f30109b91144007b57a2/codabench_results). |
+| **Official resources** | [Challenge](https://neural-interfaces26.github.io/) · [Tracks](https://neural-interfaces26.github.io/tracks) · [Awards](https://neural-interfaces26.github.io/prizes) | [Challenge](https://eeg2025.github.io/) · [HBN EEG](https://eeg2025.github.io/data/) · [Leaderboard](https://eeg2025.github.io/leaderboard/) |
 
-KU_MAILAB entered all three EEG tracks, working on image retrieval with Alljoined-1.6M, mental-task decoding with PROTEUS, and time-to-sleep prediction with Muse wearable EEG.
+<details>
+<summary><strong>Organizers and prize sponsors</strong></summary>
 
-[Official challenge](https://neural-interfaces26.github.io/) · [Tracks and data](https://neural-interfaces26.github.io/tracks) · [Awards](https://neural-interfaces26.github.io/prizes)
+<img src="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/2026-partners.svg" width="1080" alt="2026 hosts: Yneuro, Inria and UC San Diego. EEG track prize sponsors: Alljoined, Meta FAIR Brain &amp; AI and Muse.">
 
-<img src="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/2026-partners.svg" width="1000" alt="Challenge hosts: Yneuro, Inria and UC San Diego. EEG track prize sponsors: Alljoined, Meta FAIR Brain &amp; AI and Muse.">
+[2026 organizer and partner credits](https://neural-interfaces26.github.io/organizers) · [2025 organizing institutions](https://eeg2025.github.io/organizers/) · [2025 sponsor: Meta](https://eeg2025.github.io/#sponsors)
 
-[Official organizer and partner credits](https://neural-interfaces26.github.io/organizers)
-
-## 2025 · EEG Foundation Challenge
-
-**NeurIPS 2025 Competition Track**
-
-Predicted trial reaction time and participant-level externalizing scores from Healthy Brain Network EEG. The source dataset spans more than 3,000 participants and six cognitive tasks.
-
-<a href="https://eeg2025.github.io/"><img src="https://eeg2025.github.io/assets/img/workflow.png" width="640" alt="Official Healthy Brain Network EEG benchmark: recordings, release splits, and the two challenges."></a>
-
-[Official challenge](https://eeg2025.github.io/) · [Organizers](https://eeg2025.github.io/organizers/) · [Starter kit](https://github.com/eeg2025/startkit) · [Results](https://eeg2025.github.io/leaderboard/)
-
-[Meta, 2025 challenge sponsor](https://eeg2025.github.io/#sponsors)
+</details>
