@@ -1,31 +1,10 @@
-# EEG Foundation Challenge 2025 · Team Submission
+# KU_MAILAB Challenge Projects
 
-We competed in the **2025 EEG Foundation Challenge** at NeurIPS, which tested whether EEG models could generalize across cognitive tasks and participants.
+Competition projects by members of the Medical Artificial Intelligence Lab at Korea University.
 
-**KU_MAILAB team entry**
-
-[Official challenge](https://eeg2025.github.io/) · [Codabench](https://www.codabench.org/competitions/9975/) · [Official starter kit](https://github.com/eeg2025/startkit)
-
-## Data and tasks
-
-<p align="center">
-  <a href="https://eeg2025.github.io/">
-    <img src="https://eeg2025.github.io/assets/img/workflow.png" width="680" alt="The official challenge's overview of HBN-EEG, recording tasks, and evaluation splits.">
-  </a>
-</p>
-
-*HBN-EEG overview from the official challenge website.*
-
-The challenge used **HBN-EEG**, a dataset with EEG recordings from more than 3,000 participants across six cognitive tasks.
-
-| Challenge | Data and prediction target |
+| Challenge | Team entry |
 | --- | --- |
-| **Cross-task transfer learning** | Use EEG to predict trial-level response time in the active Contrast Change Detection task. |
-| **Externalizing factor prediction** | Use recordings across tasks to predict a participant-level CBCL externalizing factor. |
+| [2026 EEG/EMG Foundation Challenge](https://neural-interfaces26.github.io/) · NeurIPS 2026 Competition Track | **Best all-round performance**, Yneuro cross-track team award. 5th in EEG-to-Image, 13th in BCI Decoding, and 12th in Sleep Onset Detection. |
+| [2025 EEG Foundation Challenge](https://eeg2025.github.io/) · NeurIPS 2025 | Predicted trial-level response time and participant-level externalizing scores from Healthy Brain Network EEG. |
 
-## Team method and code
-
-We’re preparing the team implementation and its run instructions.
-
-<!-- Add the final team solution repository, task-specific method summary, verified run commands, and team credits here when the 2025 source is ready. -->
-
+[2026 award details](https://neural-interfaces26.github.io/awards.html) · [2025 data](https://eeg2025.github.io/data/) · [2025 official starter kit](https://github.com/eeg2025/startkit)
