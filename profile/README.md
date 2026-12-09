@@ -1,16 +1,14 @@
-# KU_MAILAB
-
 [Medical Artificial Intelligence Lab](http://mailab.korea.ac.kr/) · [BCI Team, Korea University](http://mailab.korea.ac.kr/research/team_bci.html)
 
 ## 2026 · EEG/EMG Foundation Challenge
 
-<a href="https://neural-interfaces26.github.io/"><img align="right" width="265" src="https://neural-interfaces26.github.io/assets/img/brand/hero-trophy.webp" alt="Official 2026 EEG/EMG Foundation Challenge artwork"></a>
+<a href="https://neural-interfaces26.github.io/"><img align="right" width="236" src="https://neural-interfaces26.github.io/assets/img/brand/hero-trophy.webp" alt="Official 2026 EEG/EMG Foundation Challenge artwork"></a>
 
-**NeurIPS 2026 Competition Track · Brain and Body Workshop, Sydney**
+**Best all-round performance** · Yneuro cross-track team award
 
-### Best all-round performance
+NeurIPS 2026 Competition Track · Brain and Body Workshop, Sydney
 
-KU_MAILAB won **Yneuro’s cross-track team award** after entering all three EEG tracks.
+KU_MAILAB entered all three EEG tracks.
 
 <br clear="all">
 
