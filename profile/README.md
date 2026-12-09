@@ -2,7 +2,7 @@
 
 We competed in the **2025 EEG Foundation Challenge** at NeurIPS, which tested whether EEG models could generalize across cognitive tasks and participants.
 
-**Team result · 18th overall**
+**KU_MAILAB team entry**
 
 [Official challenge](https://eeg2025.github.io/) · [Codabench](https://www.codabench.org/competitions/9975/) · [Official starter kit](https://github.com/eeg2025/startkit)
 
@@ -28,3 +28,4 @@ The challenge used **HBN-EEG**, a dataset with EEG recordings from more than 3,0
 We’re preparing the team implementation and its run instructions.
 
 <!-- Add the final team solution repository, task-specific method summary, verified run commands, and team credits here when the 2025 source is ready. -->
+
