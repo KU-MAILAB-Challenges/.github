@@ -7,8 +7,8 @@ We compete as part of the [Brain–Computer Interface (BCI) team](http://mailab.
 ## Awards and competition results
 
 <picture>
-<source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/challenge-highlights-mobile.svg">
-<img src="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/challenge-highlights-index.svg" width="1080" alt="2026: KU_MAILAB won Yneuro’s US$2,000 Best all-round performance award. Both editions are linked to the NeurIPS workshop Foundation Models for the Brain and Body. Top 3.0% in EEG-to-Image (5 of 168), 4.3% in BCI Decoding (13 of 299), and 5.8% in Sleep Onset Detection (12 of 206). 2025: Top 8.1% overall (13 of 160), 10.6% in reaction time (17 of 160), and 5.6% in externalizing scores (9 of 160).">
+<source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/challenge-results-final-mobile.svg">
+<img src="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/challenge-results-final-index.svg" width="1080" alt="2026: KU_MAILAB won Yneuro’s US$2,000 Best all-round performance award. Top 3.0% in EEG-to-Image (5 of 168), 4.3% in BCI Decoding (13 of 299), and 5.8% in Sleep Onset Detection (12 of 206). 2025: Top 8.1% overall (13 of 160), 10.6% in reaction time (17 of 160), and 5.6% in externalizing scores (9 of 160).">
 </picture>
 
 ### Challenge archive
@@ -22,7 +22,7 @@ We compete as part of the [Brain–Computer Interface (BCI) team](http://mailab.
 <summary>Ranking sources and event sizes</summary>
 
 - **2026** · The [Foundation Models for the Brain and Body workshop](https://brainbodyfm-workshop.github.io/) hosts the awards session. Certified places come from the organizer-issued award certificate. Track field sizes count unique team labels on the [published sealed leaderboard](https://neural-interfaces26.github.io/leaderboard.html), with the Track 1 entry under `jmokim` grouped with KU_MAILAB.
-- **2025** · The [Foundation Models for the Brain and Body workshop](https://brainbodyfm-workshop.github.io/2025/) hosted the challenge winner spotlight. The [published final-phase results](https://github.com/eeg2025/eeg2025.github.io/tree/b6e45f3b731e669dec49f30109b91144007b57a2/codabench_results) give 160 eligible ranked teams after deduplication. The [organizers reported 1,183 team and individual entrants](https://eeg2025.github.io/leaderboard/) across the event.
+- **2025** · The [published final-phase results](https://github.com/eeg2025/eeg2025.github.io/tree/b6e45f3b731e669dec49f30109b91144007b57a2/codabench_results) give 160 eligible ranked teams after deduplication. The [organizers reported 1,183 team and individual entrants](https://eeg2025.github.io/leaderboard/) across the event.
 - Top percentages are rank divided by the number of ranked teams.
 
 </details>
@@ -50,6 +50,6 @@ We compete as part of the [Brain–Computer Interface (BCI) team](http://mailab.
 
 <img src="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/2025-organizers-sponsors.svg" width="1080" alt="Meta sponsored the awards. Selected organizing institutions: Inria, UC San Diego, Donders Institute and Child Mind Institute.">
 
-[Organizing&nbsp;institutions](https://eeg2025.github.io/#organizing-institutions)&emsp;[Award&nbsp;sponsorship](https://eeg2025.github.io/leaderboard/)&emsp;[2025&nbsp;workshop](https://brainbodyfm-workshop.github.io/2025/)
+[Organizing&nbsp;institutions](https://eeg2025.github.io/#organizing-institutions)&emsp;[Award&nbsp;sponsorship](https://eeg2025.github.io/leaderboard/)&emsp;[Related&nbsp;2025&nbsp;workshop](https://brainbodyfm-workshop.github.io/2025/)
 
 </details>
